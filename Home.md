@@ -5,7 +5,6 @@ Welcome to the CineView wiki!
 
 Script:
 
-```md
 
 Hi there, I'm Christina Kopecky and I'm here today to talk to you about CineView! 
 
@@ -56,5 +55,3 @@ It was built using PostgreSQL, Express, React and Node JS. OAuth was used to imp
 Thank you for watching.
 
 
-
-```
